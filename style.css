@@ -1,0 +1,322 @@
+:root{
+    --primary-color:#9f7aea;
+    --secondary-color: #ae5fea;
+    --accent: red;
+    --box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    --greadient: linear-gradient(to right, rgba(0,0,0,0.7)0%, rgba(0,0,0,0.3)50%);
+    --transform: translateY(-5px);
+    --transition: all 0.3s;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lora', serif;
+}
+body{
+    color: #333;
+    line-height: 1.6;
+}
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+header{
+    padding: 25px 0;
+    position: absolute;
+    width: 100%;
+    z-index: 100;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+    font-size: 28px;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+}
+.nav-link a{
+    margin-left: 30px;
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+.nav-link a:hover{
+    color: #9f7aea;
+}
+.hero{
+    height: 100vh;
+    background: url(img/Background.jpg);
+    display: flex;
+    align-items: center;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+}
+.hero::after{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--greadient);
+}
+
+/* hero */
+.hero-content{
+    position: relative;
+    z-index: 2;
+    color: white;
+    max-width: 600px;
+}
+h1{
+    font-size: 60px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+p{
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    /* background-attachment: fixed; */
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+.btn{
+    display: inline-block;
+    padding: 14px 32px;
+    background-color: var(--primary-color);
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 500;
+    transition: var(--transition);
+}
+.btn:hover{
+    background-color: var(--secondary-color);
+    transform: var(--transform);
+    box-shadow: var(--box-shadow);
+}
+
+/* Tours */
+.tours{
+    padding: 100px 0;
+    background-color: #faf5ff;
+}
+.section-title{
+    text-align: center;
+    margin-bottom: 60px;
+}
+.section-title h2{
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: #553c9a;
+}
+.section-title p{
+    color: #4a5568;
+    max-width: 700px;
+    margin: 0 auto;
+}
+.tours-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+.tours-card{
+    background-color: white;
+    border-radius: 0 0 15px 0;
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+    border: 1px solid black;
+}
+.tours-card:hover{
+    transform: var(--transform);
+    box-shadow: var(--box-shadow);
+    border-color: #d6bcfa;
+}
+.tours-img{
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+.tours-img img{
+    width: 100%;
+    height: 100%;
+}
+.tours-content{
+    padding: 25px;
+}
+.tours-content h3{
+    font-size: 22px;
+    font-family: Arial;
+    margin-bottom: 10px;
+    color: #553c9a;
+    margin-bottom: 20px;
+}
+.tours-content p{
+    font-size: 16px;
+    color: #4a5568;
+    margin-bottom: 20px;
+}
+.tours-meta{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.price{
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+.duration{
+    font-size: 14px;
+    background-color: #faf5ff;
+    color: #805ad5;
+    padding: 5px 15px;
+}
+
+/* Features */
+.features{
+    padding: 100px 0;
+    background-color: #553c9a;
+    color: wheat;
+}
+.features-gird{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+.features-item{
+    text-align: center;
+    padding: 30px;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    transition: var(--transition);
+}
+.features-item:hover{
+    background-color: rgba(255, 255, 255, 0.05);
+    transform: var(--transform);
+}
+.features-icon{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+.features-item h3{
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+.features-item p{
+    font-size: 16px;
+    opacity: 0.8;
+}
+
+/* Testimonials */
+.testimonials{
+    padding: 100px 0;
+    background-color: #f8f9fa;
+}
+.testimonials h2{
+    text-align: center;
+    margin-bottom: 60px;
+    font-size: 36px;
+    color: #553c9a;
+}
+.testimonial-gird{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+.testimonial-card{
+    background-color: white;
+    padding: 30px;
+    border-radius: 0;
+    box-shadow: var(--box-shadow);
+    transition: var(--transition);
+    border-left: 4px solid #9f7aea;
+}
+.testimonial-card:hover{
+    transform: var(--transform);
+    box-shadow: var(--box-shadow);
+}
+.testimonial-text{
+    font-style: italic;
+    margin-bottom: 20px;
+    color: #4a5568;
+}
+.testimonial-author{
+    display: flex;
+    align-items: center;
+}
+.author-avatar{
+    width: 50px;
+    height: 50px;
+    background-size: cover;
+    background-position: center;
+    margin-right: 15px;
+}
+.author-avatar img{
+    width: 100%;
+    height: 100%;
+    border: 1px solid;
+    border-radius: 50%;
+}
+.author-info h4{
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: #553c9a;
+}
+.author-info p{
+    font-size: 14px;
+    color: #788096;
+}
+
+/* Newsletter */
+.newsletter{
+    padding: 80px 0;
+    background-color: #9f7aea;
+    color: white;
+    text-align: center;
+}
+.newsletter h2{
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+.newsletter p{
+    max-width: 600px;
+    margin: 0 auto 30px;
+    opacity: 0.9;
+}
+.newsletter-form{
+    display: flex;
+    max-width: 500px;
+    margin: 0 auto;
+}
+.newsletter-form input{
+    flex: 1;
+    padding: 15px;
+    border: none;
+    border-radius: 10px 0 0 10px;
+    font-size: 16px;
+}
+.newsletter-form button{
+    padding: 15px 25px;
+    background-color: #553c9a;
+    color: white;
+    border: none;
+    border-radius: 0 10px 10px 0;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.newsletter-form button:hover{
+    background-color: #44337a;
+}
